@@ -42,10 +42,7 @@ The design Arcoon imitates: the home grid and folders, the motion and cursor, th
 - **Cocoon's interface.** The home screen, folders and smart folders, dock, bracket cursor, page and folder motion, navigation sounds and haptics follow Cocoon 3.11 instead of Argosy's own design.
 - **Silk theme store.** Cocoon-style themes, sound packs, music and jingles, applied live.
 - **Cocoon hero pages.** The upper screen shows the focused game's art and logo, with a layer bar for info, achievements and journey, and matching corner pills for status and friends.
-- **Settings that never swap screens.** On dual-screen devices, Settings opens on the upper screen while the lower screen shows live, moving previews of each section, with no screen swap or flicker.
-- **Quick menus that grow out of their pill.** R1 and L1 open the quick settings and friends menus by morphing the status and friends pills in place, the way Cocoon does.
 - **Steam friends and chat** *(in progress)*. Sign in with a QR code, see which Steam friends are online and what they are playing, and chat with them, with the chat on the upper screen and the keyboard on the lower one.
-- **Dual-screen polish.** Fixes for the upper screen losing the highlighted game after a screen swap, a steadier hand-off between screens, and a faster game details page (fewer duplicate server requests, no needless redraws of the upper screen).
 
 ### What it adds over Cocoon
 
