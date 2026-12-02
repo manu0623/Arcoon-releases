@@ -63,7 +63,7 @@ Arcoon is a **pre-release** project developed and tested mainly on the **AYN Tho
 1. Download the latest APK from [Arcoon releases](https://github.com/manu0623/Arcoon-releases/releases/latest).
 2. Install it on your device.
 3. Run it and follow the setup wizard.
-4. Connect to your RomM server, or skip it for local-only use.
+4. Connect to your RomM server
 5. Sync your library and start playing.
 
 > New to RomM? Set up your self-hosted game library at [github.com/rommapp/romm](https://github.com/rommapp/romm).
